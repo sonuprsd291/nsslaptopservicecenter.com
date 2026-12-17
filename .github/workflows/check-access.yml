@@ -1,0 +1,88 @@
+name: Check FTP and WordPress access (read-only)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/check-access.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read-only checks
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+        run: |
+          python3 - <<'PY'
+          import json, os, base64, ftplib, ssl, urllib.request, urllib.error
+          s = {k: v for k, v in json.loads(os.environ["ALL_SECRETS"]).items() if k != "github_token"}
+          def note(msg): print(f"::notice title=check::{msg}")
+          note("Secret names: " + ", ".join(sorted(s)))
+          def pick(*subs, exclude=()):
+              for k in sorted(s):
+                  K = k.upper()
+                  if all(x in K for x in subs) and not any(e in K for e in exclude) and s[k].strip():
+                      return k, s[k].strip()
+              return None, None
+          # FTP
+          hk, host = pick("FTP", "HOST")
+          if not host: hk, host = pick("FTP", "SERVER")
+          uk, user = pick("FTP", "USER")
+          pk, pw = pick("FTP", "PASS")
+          ptk, port = pick("FTP", "PORT")
+          note(f"FTP using {hk}, {uk}, {pk}, port={ptk or 'default 21'}")
+          if host and user and pw:
+              host = host.replace("ftp://", "").replace("ftps://", "").rstrip("/")
+              port = int(port) if port else 21
+              done = False
+              for mode in ("FTPS", "FTP"):
+                  try:
+                      f = ftplib.FTP_TLS(timeout=30) if mode == "FTPS" else ftplib.FTP(timeout=30)
+                      f.connect(host, port)
+                      f.login(user, pw)
+                      if mode == "FTPS": f.prot_p()
+                      cwd = f.pwd()
+                      names = f.nlst()
+                      note(f"FTP OK via {mode}. Login dir: {cwd}. Entries: {', '.join(sorted(names)[:40])}")
+                      for cand in ("public_html", "wp-content", "htdocs", "www"):
+                          if cand in names:
+                              try:
+                                  sub = f.nlst(cand)
+                                  note(f"{cand}/ has {len(sub)} entries, wp-config.php present: {any(x.endswith('wp-config.php') for x in sub)}")
+                              except Exception as e: note(f"list {cand} failed: {e}")
+                      f.quit(); done = True; break
+                  except Exception as e:
+                      note(f"FTP {mode} failed: {type(e).__name__}: {str(e)[:200]}")
+              if not done: note("FTP: no working login")
+              # SFTP hint
+              if port == 22: note("Port 22 suggests SFTP, ftplib cannot test it")
+          else:
+              note("FTP: missing host/user/password secret")
+          # WordPress
+          urk, url = pick("WP", "URL")
+          if not url: urk, url = pick("WORDPRESS", "URL")
+          wuk, wuser = pick("WP", "USER")
+          wpk, wpw = pick("WP", "APP")
+          if not wpw: wpk, wpw = pick("WP", "PASS")
+          note(f"WP using {urk}, {wuk}, {wpk}")
+          url = (url or "https://www.nsslaptopservicecenter.com").rstrip("/")
+          if wuser and wpw:
+              tok = base64.b64encode(f"{wuser}:{wpw}".encode()).decode()
+              req = urllib.request.Request(url + "/wp-json/wp/v2/users/me?context=edit",
+                    headers={"Authorization": "Basic " + tok, "User-Agent": "Mozilla/5.0 access-check"})
+              try:
+                  d = json.load(urllib.request.urlopen(req, timeout=30))
+                  caps = [c for c, v in (d.get("capabilities") or {}).items() if v]
+                  key = [c for c in ("manage_options","edit_theme_options","install_plugins","activate_plugins","edit_pages","edit_others_pages","publish_pages","edit_posts","publish_posts","upload_files","unfiltered_html","edit_files") if c in caps]
+                  note(f"WP OK. user id={d.get('id')} name={d.get('name')} roles={d.get('roles')}")
+                  note(f"WP key caps: {', '.join(key)} (total {len(caps)} caps)")
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode(errors="replace")[:300]
+                  note(f"WP auth failed HTTP {e.code}: {body}")
+              except Exception as e:
+                  note(f"WP request error: {type(e).__name__}: {str(e)[:200]}")
+          else:
+              note("WP: missing user/app-password secret")
+          PY
