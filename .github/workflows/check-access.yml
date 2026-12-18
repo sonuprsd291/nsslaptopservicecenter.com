@@ -1,4 +1,4 @@
-name: Check FTP and WordPress access (read-only)
+name: Check FTP and WordPress access (read-only) - FTP_SERVER
 on:
   workflow_dispatch:
   push:
