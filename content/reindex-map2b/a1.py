@@ -86,7 +86,7 @@ add(4379,492,"faridabad/sector-35","no searches recorded; subject chosen: keyboa
 add(4371,493,"faridabad/sector-37","no searches recorded; subject chosen: sound and microphone faults",
 "No Sound on Laptop? Repair in Sector 37, Faridabad | NSS",
 "No sound, crackling speakers or a dead mic on your laptop in Sector 37, Faridabad? Fix the settings first, then see speaker prices and pickup details.",
-["The other person says “I cannot hear you” and the meeting has already started. Sound faults are annoying because the laptop works well in every other way. In Sector 37, close to the Delhi border, we often collect laptops from people who work on calls all day.",
+["The other person says “I cannot hear you” and the meeting has already started. Sound faults are annoying because the laptop works well in every other way. In Sector 37, close to the Delhi border, many people work on calls all day.",
  "In many cases it is only a setting. Do the four checks here first. If they do not help, the speaker, the audio jack or the audio chip is the next suspect."],
 "Four Sound Problems and Their Causes",
 [("No sound at all","Click the speaker icon and check the output device. Windows often stays on a Bluetooth headset or a TV that is no longer there."),

@@ -1,0 +1,1477 @@
+[
+ {
+  "id": 4346,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-1/#service",
+   "name": "Laptop repair in DLF Phase 1, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "In DLF Phase 1, Gurugram? Our Sikanderpur centre is minutes away. What to bring, how free diagnosis works, and which repairs can finish the same day.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-1/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Phase 1, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4347,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-2/#service",
+   "name": "Laptop repair in DLF Phase 2, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Out-of-warranty MacBook repair for DLF Phase 2, Gurugram. Liquid, battery, screen and keyboard faults, prices by model, and our Sikanderpur centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-2/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Phase 2, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4348,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-3/#service",
+   "name": "Laptop repair in DLF Phase 3, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo IdeaPad, ThinkPad or LOQ trouble in DLF Phase 3, Gurugram? Faults that shared flats see most, part prices, reset steps and pickup options.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-3/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Phase 3, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4349,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-4/#service",
+   "name": "Laptop repair in DLF Phase 4, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Asus VivoBook, ZenBook, TUF or ROG repair for DLF Phase 4, Gurugram. Prices by series, OLED screen facts, MyAsus tests and a centre in Sikanderpur.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-4/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Phase 4, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4350,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-5/#service",
+   "name": "Laptop repair in DLF Phase 5, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Dell XPS, HP Spectre, ThinkPad X1 or Yoga trouble in DLF Phase 5, Gurugram? Why slim laptops cost more to repair, what to ask, and safe pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/dlf-phase-5/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Phase 5, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4345,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/golf-course-extension-road/#service",
+   "name": "Laptop repair in Golf Course Extension Road, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Microsoft Surface repair for Golf Course Extension Road, Gurugram. Battery, screen, Type Cover and charging faults, honest limits and a local centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/golf-course-extension-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Golf Course Extension Road, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4344,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/golf-course-road/#service",
+   "name": "Laptop repair in Golf Course Road, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Broken laptop screen on Golf Course Road, Gurugram? Find out if yours is HD, Full HD, touch, 4K or OLED, what each costs, and how to avoid a mismatch.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/golf-course-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Golf Course Road, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4338,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/laptop-repair-service-in-dlf-cyber-city/#service",
+   "name": "Laptop repair in DLF Cyber City, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Office laptop broken in DLF Cyber City, Gurugram? Who should approve the repair, how to protect company data, and what a quick repair can include.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/laptop-repair-service-in-dlf-cyber-city/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "DLF Cyber City, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4339,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/laptop-repair-service-in-udyog-vihar-phase1/#service",
+   "name": "Laptop repair in Udyog Vihar Phase 1, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Laptop will not print in your Udyog Vihar Phase 1 office, Gurugram? Find out if the laptop, the network or the printer is at fault, and book one visit.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/laptop-repair-service-in-udyog-vihar-phase1/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Udyog Vihar Phase 1, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4351,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-14/#service",
+   "name": "Laptop repair in Sector 14, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Looking for a Dell service center in Sector 14, Gurgaon? How to find the official one, and when our independent Dell repair in Sikanderpur fits better.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-14/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 14, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4352,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-15/#service",
+   "name": "Laptop repair in Sector 15, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair for Sector 15, Gurugram at our Sikanderpur centre. HP Pavilion, 15s, EliteBook and Victus faults, price list and a pre-visit test.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-15/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 15, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4353,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-21/#service",
+   "name": "Laptop repair in Sector 21, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Laptop beeps and shows nothing in Sector 21, Gurugram? What beep codes mean, a safe RAM check, likely costs and when to bring it to our centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-21/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 21, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4354,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-22/#service",
+   "name": "Laptop repair in Sector 22, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Acer Aspire, Swift, Nitro or Predator repair for Sector 22, Gurugram. Known weak points, part prices, battery reset trick and pickup or walk-in.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-22/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 22, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4355,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-23/#service",
+   "name": "Laptop repair in Sector 23, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Laptop case bulging or touchpad lifting in Sector 23, Gurugram? It may be a swollen battery. What to do now, what never to do, and what it costs.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-23/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 23, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4356,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-29/#service",
+   "name": "Laptop repair in Sector 29, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "MSI Katana, GF63, Raider or Modern repair for Sector 29, Gurugram. Overheating, hinge and charger faults, a home FPS test and our local centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-29/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 29, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4357,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-31/#service",
+   "name": "Laptop repair in Sector 31, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Laptop turns off by itself in Sector 31, Gurugram? Four tests to find out if it is heat, battery, charger or board, with costs and booking details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-31/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 31, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4358,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-32/#service",
+   "name": "Laptop repair in Sector 32, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Files hidden, shortcut virus or a sick office laptop in Sector 32, Gurugram? Recover documents, stop the spread by pen drive, and plan simple backups.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-32/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 32, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4359,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-40/#service",
+   "name": "Laptop repair in Sector 40, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Dead keys or no backlight on your laptop in Sector 40, Gurugram? Find out if a repair is possible, what a new keyboard costs, and how long it takes.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-40/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 40, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4360,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-43/#service",
+   "name": "Laptop repair in Sector 43, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Samsung laptop repair for Sector 43, Gurugram. Galaxy Book battery, charging and screen faults, what to ask Samsung first, and our nearby centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-43/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 43, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4361,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-46/#service",
+   "name": "Laptop repair in Sector 46, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Old laptop in Sector 46, Gurugram: repair it, buy refurbished, or buy new? A simple cost rule, three real examples and free diagnosis at our centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sector-46/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 46, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4362,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sohna-road/#service",
+   "name": "Laptop repair in Sohna Road, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "External monitor or dock not working with your laptop on Sohna Road, Gurugram? Cable, port and settings checks, repair costs and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/sohna-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sohna Road, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4342,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-2/#service",
+   "name": "Laptop repair in Udyog Vihar Phase 2, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Office laptops ageing in Udyog Vihar Phase 2, Gurugram? A 15-minute check list for admins, what to repair first, price ranges and group pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-2/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Udyog Vihar Phase 2, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4340,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-3/#service",
+   "name": "Laptop repair in Udyog Vihar Phase 3, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Headset, mic or call audio failing on a laptop in Udyog Vihar Phase 3, Gurugram? A quick test plan for support teams, jack repair and speaker prices.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-3/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Udyog Vihar Phase 3, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4341,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-4/#service",
+   "name": "Laptop repair in Udyog Vihar Phase 4, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Start-up in Udyog Vihar Phase 4, Gurugram without an IT team? Who fixes what, a spare-laptop rule, founder data tips, repair prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-4/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Udyog Vihar Phase 4, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4343,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-5/#service",
+   "name": "Laptop repair in Udyog Vihar Phase 5, Gurugram",
+   "serviceType": "Laptop repair",
+   "description": "Laptop stuck on the logo or dead after a BIOS update in Udyog Vihar Phase 5, Gurugram? Recovery steps by brand, chip repair costs and centre help.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/gurugram/udyog-vihar-phase-5/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Udyog Vihar Phase 5, Gurugram",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Gurugram"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]
