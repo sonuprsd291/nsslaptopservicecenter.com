@@ -1,0 +1,497 @@
+[
+ {
+  "id": 2175,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-fan/hp/",
+  "rank_math_title": "HP Laptop Fan Replacement Cost (90B Error) | NSS",
+  "rank_math_description": "HP laptop fan price by type: ₹800 to ₹8,000 for cleaning, single, dual and gaming fans. What the 90B message means, and how to find the right fan.",
+  "acf": {
+   "introduction_heading": "HP Fan Price: Which Fan Does Your Laptop Have?",
+   "introduction_paragraph": "<p>HP uses four kinds of cooling, and the kind decides the price. A slim HP 14 has one small fan. A Pavilion Gaming or Victus has two. An Omen has two larger ones with more heat pipes. Some very slim EliteBooks have a fan that is as thin as a coin.</p><p>If your HP starts with the message “System Fan (90B)”, the board has asked the fan for its speed and got no answer. In that case a cleaning may still help, but a new fan is more likely.</p>",
+   "estimated_cost_heading": "HP Laptop Fan Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>HP Fan Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Fan cleaning &amp; minor repair</td><td>₹800 – ₹1,500</td></tr><tr><td>Standard HP cooling fan replacement</td><td>₹1,500 – ₹3,000</td></tr><tr><td>Dual-fan or performance model replacement</td><td>₹2,500 – ₹5,000</td></tr><tr><td>Gaming / high-speed HP fan replacement</td><td>₹4,000 – ₹8,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>On models with two fans, ask if the quote is for one side or for both. Left and right fans are different parts.</p>",
+   "factors_affect_heading": "What Moves an HP Fan Quote Up or Down",
+   "factor_paragraph": "<ul><li><strong>Fan alone or with heatsink:</strong> on some HP models both come as one unit.</li><li><strong>Number of pins:</strong> three-pin and four-pin fans look alike, but do not control speed in the same way.</li><li><strong>Depth of the work:</strong> on some Pavilion models the board has to come out to reach the fan.</li><li><strong>Thermal paste:</strong> it is always renewed when the heatsink is lifted.</li><li><strong>Age:</strong> fans for discontinued HP series take longer to find.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New HP Fan?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The fan spins, but is loud from dust</li><li>The 90B message appears only now and then</li><li>The noise stops when the laptop is tilted</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The blade scrapes or has broken</li><li>The 90B message appears at every start</li><li>The fan has play when you touch the centre</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>Do not press Enter every day to skip the 90B message. The HP then runs without cooling, and a fan costs far less than a board.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>Reading of temperatures and fan speed before the work</li><li>Opening and cleaning of the cooler and vents</li><li>The fan by HP spare part number</li><li>New thermal paste where the cooler is lifted</li><li>A load test after closing</li></ul>",
+   "brands_heading": "Fan Types by HP Series",
+   "brands_paragraph": "<ul><li><strong>HP 14, 15 and Pavilion:</strong> mostly one fan, in the standard range</li><li><strong>ProBook and EliteBook:</strong> one slim fan, with good access on most models</li><li><strong>Envy and Spectre:</strong> one or two thin fans, tighter to work in</li><li><strong>Victus and Omen:</strong> two gaming fans, sold per side</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact HP Fan Price",
+   "service_availability__near_me_paragraph": "<p>Send us the product number from the sticker, such as 15s-fq5007TU, and we will tell you which row of the table applies.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices HP Fan Work",
+   "why_choose_paragraph": "<ul><li>We quote cleaning first, if cleaning is enough</li><li>Left and right fan are listed separately</li><li>The fan speed is shown to you after the repair</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/hp/\">HP laptop repair</a>.</p>",
+   "faqs_heading": "HP Fan Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "What does HP error 90B cost to fix?",
+     "faq_answer": "If it is dust, the cleaning row applies. If the fan is dead, the row for your fan type applies."
+    },
+    {
+     "faq_question": "Where is the HP fan part number?",
+     "faq_answer": "On the label of the fan. It usually has the form L12345-001. We can also find it from the product number."
+    },
+    {
+     "faq_question": "Should I change both fans on a Victus?",
+     "faq_answer": "Only the faulty one, if the other is quiet and quick. With high hours, both together save a second opening."
+    },
+    {
+     "faq_question": "Is thermal paste an extra charge?",
+     "faq_answer": "Ask for it in the quote. It belongs to any work in which the cooler is removed."
+    },
+    {
+     "faq_question": "Can I buy the fan and bring it to you?",
+     "faq_answer": "Ask us first. Many fans sold online fit another version of the same HP series."
+    },
+    {
+     "faq_question": "Is the fan noise of an Omen a fault?",
+     "faq_answer": "Not if it follows the load. A scraping or clicking sound is one."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2177,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-hard-drive/hp/",
+  "rank_math_title": "HP Laptop Hard Drive & SSD Replacement Cost | NSS",
+  "rank_math_description": "HP hard disk and SSD prices by type: HDD, SATA and NVMe from ₹2,000 to ₹18,000. Find out which drive your HP takes and what error 3F0 means.",
+  "acf": {
+   "introduction_heading": "HP Hard Disk or SSD: What Will It Cost?",
+   "introduction_paragraph": "<p>The price depends less on the HP and more on the drive you choose. So first find out what your laptop can take. HP models up to about 2018 often have a 2.5-inch bay. Newer ones have only an M.2 slot, and a normal hard disk does not fit any more.</p><p>If the screen shows “Boot Device Not Found (3F0)”, the HP cannot see its drive. It can be a dead drive, a loose cable or only a setting. Have it tested before you buy a new one.</p>",
+   "estimated_cost_heading": "HP Laptop Hard Drive and SSD Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>HP Hard Drive and SSD Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>HDD replacement (500GB – 1TB)</td><td>₹2,000 – ₹4,500</td></tr><tr><td>SATA SSD replacement (240GB – 1TB)</td><td>₹2,500 – ₹7,000</td></tr><tr><td>NVMe SSD replacement (256GB – 1TB)</td><td>₹4,000 – ₹12,000</td></tr><tr><td>High-capacity / premium SSD replacement</td><td>₹8,000 – ₹18,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>SSD prices change often, because memory chips are traded worldwide. Ask for the rate of the day with brand and capacity.</p>",
+   "factors_affect_heading": "What Your HP Decides, and What You Decide",
+   "factor_paragraph": "<ul><li><strong>Slot:</strong> 2.5-inch, M.2 SATA or M.2 NVMe. Your HP sets this.</li><li><strong>Length:</strong> some small HP models take only a short M.2 card.</li><li><strong>Capacity:</strong> your choice. 512 GB is a sensible size for most people.</li><li><strong>Copying:</strong> moving Windows and files is separate work from fitting the drive.</li><li><strong>Recovery:</strong> data from a dead drive has its own price and is never part of this table.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New HP Drive?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>Error 3F0 goes away after the cable is reseated</li><li>The disk test in F2 is passed, and only Windows is damaged</li><li>Space is the only problem, and a second slot is free</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>HP’s F2 test shows a failure ID for the drive</li><li>The hard disk clicks</li><li>The laptop still starts from a slow hard disk</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>If your files matter, stop starting the laptop again and again. Tell us first that you need the data, and only then talk about the new drive.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>A health report of the old drive</li><li>The new drive with brand and capacity on the bill</li><li>Fitting, with the bracket or cable that HP uses</li><li>A check that the BIOS sees the drive</li><li>A speed and start test</li></ul>",
+   "brands_heading": "Which Drive Fits Which HP",
+   "brands_paragraph": "<ul><li><strong>Older HP 15, Pavilion and ProBook:</strong> 2.5-inch bay, so HDD or SATA SSD</li><li><strong>HP 14s, 15s and newer Pavilion:</strong> M.2 NVMe, some with an extra bay</li><li><strong>EliteBook:</strong> M.2 NVMe, sometimes with a short card</li><li><strong>Victus and Omen:</strong> NVMe, often with a second slot</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact HP Hard Drive and SSD Price",
+   "service_availability__near_me_paragraph": "<p>Tell us the product number and how many gigabytes you use now. With that, we can name the row and the size.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices HP Hard Drive and SSD Work",
+   "why_choose_paragraph": "<ul><li>The slot is checked before a drive is ordered</li><li>Fitting, copying and recovery are three separate lines</li><li>You can ask for your old drive back</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/hp/\">HP laptop repair</a>.</p>",
+   "faqs_heading": "HP Hard Drive and SSD Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "Can I put an SSD in an old HP 15 with a hard disk?",
+     "faq_answer": "Yes, in nearly every case. A SATA SSD goes into the same bay."
+    },
+    {
+     "faq_question": "Is Windows included in the drive price?",
+     "faq_answer": "The drive is the part. Ask for Windows setup or copying in the same quote."
+    },
+    {
+     "faq_question": "Will I need a new Windows licence?",
+     "faq_answer": "Normally not. The licence of an HP is tied to its board, not to the drive."
+    },
+    {
+     "faq_question": "What does failure ID mean in the HP test?",
+     "faq_answer": "It is a code for the failed part. Take a photo, as it also helps with an HP warranty claim."
+    },
+    {
+     "faq_question": "Is NVMe worth more money than SATA?",
+     "faq_answer": "If your HP has an NVMe slot, yes. If it has only a SATA slot, there is no choice to make."
+    },
+    {
+     "faq_question": "Can I keep the hard disk as a second drive?",
+     "faq_answer": "If your model has both a bay and an M.2 slot, yes. It is a good place for photos."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2828,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-hinge/macbook/",
+  "rank_math_title": "MacBook Hinge Repair & Replacement Cost | NSS",
+  "rank_math_description": "MacBook hinge prices from ₹1,500 for tightening to ₹15,000+ with display work. See when a loose MacBook lid needs only screws, and when it needs more.",
+  "acf": {
+   "introduction_heading": "MacBook Hinge: Four Repairs, Four Prices",
+   "introduction_paragraph": "<p>A MacBook hinge is part of the display unit. It is screwed to the body with a few strong screws, and a clutch inside holds the lid at any angle. This is why there are four prices: tighten the screws, change one side, change both, or work on the complete lid.</p><p>Here is a quick test. Hold the Mac upright and tilt it gently. If the lid falls by itself, the clutch is worn. If the whole lid wobbles at the base, the screws are loose, and that is the good news.</p>",
+   "estimated_cost_heading": "MacBook Hinge Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>MacBook Hinge Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Hinge adjustment / tightening</td><td>₹1,500 – ₹3,000</td></tr><tr><td>Single hinge replacement</td><td>₹3,000 – ₹6,000</td></tr><tr><td>Dual hinge replacement</td><td>₹4,000 – ₹8,000</td></tr><tr><td>Hinge with display assembly repair</td><td>₹6,000 – ₹15,000+</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>When the display itself is broken as well, compare with <a href=\"https://www.nsslaptopservicecenter.com/replacement-cost/laptop-screen/macbook/\">MacBook screen replacement cost</a> before you approve a hinge job.</p>",
+   "factors_affect_heading": "Five Things That Decide the MacBook Hinge Price",
+   "factor_paragraph": "<ul><li><strong>Air or Pro:</strong> the older Air has a softer, smaller hinge.</li><li><strong>Cables in the hinge:</strong> on many Retina models the screen cable runs right past it.</li><li><strong>Bent aluminium:</strong> after a fall the body has to be straightened first.</li><li><strong>Glued parts:</strong> on some models the hinge cannot be separated from the lid without risk.</li><li><strong>Donor parts:</strong> hinges are often taken from a tested display unit, as Apple does not sell them alone.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New MacBook Hinge?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The screws at the base are loose</li><li>The lid is only a bit too easy to move</li><li>There is a click, but no play</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The lid falls shut</li><li>One side lifts away from the body</li><li>The screen flickers when the lid moves</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>Do not wait if the picture flickers at certain angles. The cable is then being pulled, and a hinge repair turns into a display repair.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>A check of both hinges and the clutch</li><li>A look at the display cables under magnification</li><li>Tightening with the correct torque</li><li>Alignment of the lid, so that it closes evenly</li><li>A test of the picture at every angle</li></ul>",
+   "brands_heading": "Hinges by MacBook Generation",
+   "brands_paragraph": "<ul><li><strong>MacBook Air until 2017:</strong> screws can loosen, a tightening often helps</li><li><strong>MacBook Air Retina and M series:</strong> hinge and lid belong together</li><li><strong>MacBook Pro 13-inch:</strong> strong hinge, faults mostly after a fall</li><li><strong>MacBook Pro 14, 15 and 16-inch:</strong> heavier lid, so alignment matters more</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact MacBook Hinge Price",
+   "service_availability__near_me_paragraph": "<p>The model number, for example A2337, is printed in small letters on the bottom. Send it with a short video of the lid.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices MacBook Hinge Work",
+   "why_choose_paragraph": "<ul><li>We try the smallest repair first</li><li>You hear before the work if the display could be affected</li><li>Screen, camera and sleep sensor are tested after closing</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/macbook/\">MacBook repair</a>.</p>",
+   "faqs_heading": "MacBook Hinge Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "Can a loose MacBook hinge be tightened at home?",
+     "faq_answer": "The screws are inside. On some models the display cables cover them, so it is not a safe home job."
+    },
+    {
+     "faq_question": "Is a stiff MacBook hinge a fault?",
+     "faq_answer": "A lid that lifts the base is too tight or bent. Do not force it, have it checked."
+    },
+    {
+     "faq_question": "Why does the price go up to ₹15,000 or more?",
+     "faq_answer": "Because the hinge can be a fixed part of the display unit, and then the lid has to be worked on."
+    },
+    {
+     "faq_question": "Does Apple replace only the hinge?",
+     "faq_answer": "Usually the complete display unit is changed. That is why many owners look for an independent repair."
+    },
+    {
+     "faq_question": "Can I use the Mac with an external monitor until then?",
+     "faq_answer": "Yes. Leave the lid in one position, so that the cable does not move."
+    },
+    {
+     "faq_question": "What should I send you for a quote?",
+     "faq_answer": "The A-number, a photo of both sides and a short video of the lid as it opens."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2678,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-speaker/asus/",
+  "rank_math_title": "Asus Laptop Speaker Replacement Cost | VivoBook, ROG",
+  "rank_math_description": "Asus speaker price list: ₹800 to ₹7,000 for driver work, cable, standard and gaming speakers. Which Asus models have two, four or six speakers.",
+  "acf": {
+   "introduction_heading": "Asus Speaker Price: Two, Four or Six Speakers?",
+   "introduction_paragraph": "<p>The number of speakers is the first cost question. A basic VivoBook has two. A ZenBook Pro or a recent ROG can have four or six: small ones for speech and larger ones, which face each other, for bass. A quote for “one speaker” can mean very different parts.</p><p>The good news is that a lot of Asus sound trouble ends in the first row of the table, because the amplifier driver is missing.</p>",
+   "estimated_cost_heading": "Asus Laptop Speaker Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>Asus Speaker Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Driver / audio configuration fix</td><td>₹800 – ₹1,500</td></tr><tr><td>Internal speaker cable repair</td><td>₹1,500 – ₹2,500</td></tr><tr><td>Standard speaker replacement</td><td>₹2,000 – ₹4,500</td></tr><tr><td>Premium / gaming model speaker replacement</td><td>₹3,000 – ₹7,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>For the signs of each fault and self-tests, read <a href=\"https://www.nsslaptopservicecenter.com/service-cost/laptop-speaker/asus/\">Asus speaker problems and repair</a>.</p>",
+   "factors_affect_heading": "Why Two Asus Quotes Can Differ",
+   "factor_paragraph": "<ul><li><strong>Set or single:</strong> most Asus speakers are sold as a left and right set.</li><li><strong>Tuned box:</strong> speakers with a brand logo on the case use larger, dearer boxes.</li><li><strong>Position:</strong> on some ZenBooks they sit below the battery, which has to come out.</li><li><strong>Amplifier:</strong> a defect smart amplifier is board work and is quoted apart.</li><li><strong>Stock:</strong> VivoBook sets are common, ROG sets are often ordered.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New Asus Speaker?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The sound returned after the Asus driver was installed</li><li>The crackle comes only in one app</li><li>A cable is pinched, but the speaker is fine</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The left or right test in Windows is silent</li><li>The cone is torn</li><li>The box has cracked and buzzes</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>Ask for the driver test first. If it helps, you stay in the first row and keep your speakers.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>A test with earphones, speakers and a second driver</li><li>A tone sweep through each speaker</li><li>The set for your exact Asus model code</li><li>New foam or rubber supports where the old ones are flat</li><li>A final test of microphone and calls</li></ul>",
+   "brands_heading": "Speaker Layout by Asus Family",
+   "brands_paragraph": "<ul><li><strong>VivoBook:</strong> two speakers, standard range</li><li><strong>ZenBook:</strong> two or four, slim boxes</li><li><strong>TUF Gaming:</strong> two larger speakers</li><li><strong>ROG Strix and Zephyrus:</strong> four or six in some versions, premium range</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact Asus Speaker Price",
+   "service_availability__near_me_paragraph": "<p>The model code, such as X515EA or G513, is on the bottom label. It tells us which set you need.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices Asus Speaker Work",
+   "why_choose_paragraph": "<ul><li>You see which row applies before we open the Asus</li><li>Sets are matched by model code and plug</li><li>The amplifier is tested before it is blamed</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/asus/\">Asus laptop repair</a>.</p>",
+   "faqs_heading": "Asus Speaker Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "Can I replace just one Asus speaker?",
+     "faq_answer": "If the set is joined by a cable, both are changed. On some models, one side is sold alone."
+    },
+    {
+     "faq_question": "What does a ROG speaker repair cost?",
+     "faq_answer": "Use the premium row as a guide. The final price depends on how many units your version has."
+    },
+    {
+     "faq_question": "Is the amplifier part of the speaker price?",
+     "faq_answer": "No. It is a chip on the board and needs its own quote."
+    },
+    {
+     "faq_question": "Do six speakers fail more often than two?",
+     "faq_answer": "Not by nature. But if a small one fails, the sound only gets dull, so people notice it late."
+    },
+    {
+     "faq_question": "Does the brand on the case matter for the part?",
+     "faq_answer": "It is only the tuning partner. The part is chosen by the Asus code."
+    },
+    {
+     "faq_question": "Is the driver fix charged if it does not help?",
+     "faq_answer": "Ask for the diagnosis terms before we begin. The final repair price is always agreed first."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2671,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-speaker/lenovo/",
+  "rank_math_title": "Lenovo Laptop Speaker Replacement Cost by Series | NSS",
+  "rank_math_description": "Lenovo speaker prices: ₹800 to ₹6,500 for driver fix, wiring, standard and premium speakers. See what applies to IdeaPad, ThinkPad, Yoga and Legion.",
+  "acf": {
+   "introduction_heading": "Lenovo Speaker Price for Your Series",
+   "introduction_paragraph": "<p>Lenovo keeps a public parts list. Enter the serial number on its support page, open “Parts”, and you will see the speaker with its FRU number. With this number any workshop can give you a real price, and you can compare two offers fairly.</p><p>Without the FRU, the series is the best guide. An IdeaPad set is simple. A Yoga with a soundbar in the hinge is not.</p>",
+   "estimated_cost_heading": "Lenovo Laptop Speaker Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>Lenovo Speaker Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Driver / audio configuration fix</td><td>₹800 – ₹1,500</td></tr><tr><td>Internal speaker wiring repair</td><td>₹1,500 – ₹2,500</td></tr><tr><td>Standard speaker replacement</td><td>₹2,000 – ₹4,000</td></tr><tr><td>Premium / gaming model speaker replacement</td><td>₹3,000 – ₹6,500</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>If you are not sure that the speaker is the fault, start with <a href=\"https://www.nsslaptopservicecenter.com/service-cost/laptop-speaker/lenovo/\">Lenovo speaker tests and repair</a>.</p>",
+   "factors_affect_heading": "What Changes the Price on a Lenovo",
+   "factor_paragraph": "<ul><li><strong>Place of the speaker:</strong> base, palm rest or hinge.</li><li><strong>FRU version:</strong> one model name can have two different sets.</li><li><strong>Wiring:</strong> a break in a Yoga hinge means that the lid is opened too.</li><li><strong>Dolby models:</strong> larger boxes cost more than plain ones.</li><li><strong>Access:</strong> on most ThinkPads the speakers are visible after the base cover is off.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New Lenovo Speaker?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The mute light was the reason</li><li>The plug has slipped off the board</li><li>The wire is broken near its end and can be joined</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The FRU is easy to get and the cone is torn</li><li>Liquid has dried inside the box</li><li>The soundbar crackles at every angle</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>A joined wire is fine in the base of an IdeaPad. In a moving hinge it will break again, so there we suggest a new part.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>The FRU number on the quote</li><li>A test of mute key, driver and output</li><li>The set with its rubber mounts</li><li>A check of nearby wires for the Wi-Fi antenna</li><li>A test with voice and music</li></ul>",
+   "brands_heading": "Parts and Access by Lenovo Series",
+   "brands_paragraph": "<ul><li><strong>IdeaPad:</strong> a set in the base, standard range</li><li><strong>ThinkPad:</strong> small set, quick access</li><li><strong>Yoga:</strong> base speakers or a hinge soundbar, please send the exact name</li><li><strong>Legion and LOQ:</strong> larger set, premium range</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact Lenovo Speaker Price",
+   "service_availability__near_me_paragraph": "<p>Give us the serial number or the machine type, for example 82H8. It is on the bottom, next to a small barcode.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices Lenovo Speaker Work",
+   "why_choose_paragraph": "<ul><li>We quote with an FRU number, so that you can compare</li><li>Yoga soundbars are inspected before a price is named</li><li>The wires are laid in their channels again</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/lenovo/\">Lenovo laptop repair</a>.</p>",
+   "faqs_heading": "Lenovo Speaker Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "Where do I find the FRU of my Lenovo speaker?",
+     "faq_answer": "On Lenovo’s support page under Parts, after you enter the serial number."
+    },
+    {
+     "faq_question": "What does a Yoga soundbar cost?",
+     "faq_answer": "Take the premium row as a guide. The exact price depends on the model and on the hinge cable."
+    },
+    {
+     "faq_question": "Can ThinkPad speakers be upgraded?",
+     "faq_answer": "Not in a useful way. The box size is fixed by the case."
+    },
+    {
+     "faq_question": "Is a used speaker a good idea?",
+     "faq_answer": "It can be, if it is tested and marked as used on the bill. A torn cone is easy to hear."
+    },
+    {
+     "faq_question": "Is the labour included in these prices?",
+     "faq_answer": "Ask us to list part and labour in the quote, so that you see the full amount before you decide."
+    },
+    {
+     "faq_question": "Does a Legion need the premium speaker?",
+     "faq_answer": "It needs the set made for its case. That set is in the premium range."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2658,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-touchpad/acer/",
+  "rank_math_title": "Acer Laptop Touchpad Replacement Cost | Aspire, Nitro",
+  "rank_math_description": "Acer touchpad price: ₹800 to ₹7,500 for settings, ribbon cable, touchpad or palm rest. See why some Acer models need the complete top cover.",
+  "acf": {
+   "introduction_heading": "Acer Touchpad Price: Pad Alone or Whole Palm Rest?",
+   "introduction_paragraph": "<p>This is the question that decides between the third and the fourth row. In some Acer laptops the touchpad is held by screws and can be changed alone. In others it is fixed to the palm rest with melted plastic pins, and the clean repair is the complete top cover.</p><p>You cannot see it from outside, but we can find out from the model code before you bring the laptop.</p>",
+   "estimated_cost_heading": "Acer Laptop Touchpad Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>Acer Touchpad Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Driver / software troubleshooting</td><td>₹800 – ₹1,500</td></tr><tr><td>Ribbon cable repair</td><td>₹1,500 – ₹2,500</td></tr><tr><td>Standard touchpad replacement</td><td>₹2,000 – ₹4,000</td></tr><tr><td>Palm-rest assembly replacement</td><td>₹3,500 – ₹7,500</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>First try the key, the Windows switch and the BIOS mode. All three are explained on <a href=\"https://www.nsslaptopservicecenter.com/service-cost/laptop-touchpad/acer/\">Acer touchpad not working</a>.</p>",
+   "factors_affect_heading": "What Decides the Acer Touchpad Price",
+   "factor_paragraph": "<ul><li><strong>Mounting:</strong> screwed pads are cheaper to change than pinned ones.</li><li><strong>Palm rest with keyboard:</strong> on some Aspire models the top cover comes with the keys.</li><li><strong>Colour:</strong> silver, black and gold covers have separate part numbers.</li><li><strong>Battery:</strong> if it has swollen, it must be changed at the same time.</li><li><strong>Cable type:</strong> the thin ribbon is a small part, but it has to match in length and pins.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New Acer Touchpad?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The pad works again in Basic mode</li><li>The ribbon was loose after an upgrade</li><li>The pad is fine, and only one corner screw is missing</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The surface is cracked or lifted</li><li>There is no reaction in the BIOS</li><li>The frame around the pad is broken</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>If the palm rest is cracked and the keyboard is also weak, one top cover with keys can be cheaper than two separate repairs.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>Test of settings, driver and BIOS mode</li><li>Battery check for swelling</li><li>Part choice by model code and colour</li><li>Cleaning of the ribbon contacts</li><li>Test of clicks, scrolling and gestures</li></ul>",
+   "brands_heading": "How the Acer Families Differ",
+   "brands_paragraph": "<ul><li><strong>Aspire 3 and 5:</strong> both mounting types exist, so send the code</li><li><strong>Swift:</strong> slim metal cover, pad mostly separate</li><li><strong>Nitro:</strong> plastic cover, pad often separate</li><li><strong>Predator:</strong> larger pad, parts are ordered by model</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact Acer Touchpad Price",
+   "service_availability__near_me_paragraph": "<p>Send the full code from the label, for example A315-58, and the colour of the palm rest.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices Acer Touchpad Work",
+   "why_choose_paragraph": "<ul><li>You get the price for pad and palm rest side by side, if both are possible</li><li>The ribbon is tested before the pad is changed</li><li>Screws and clips are fitted again completely</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/acer/\">Acer laptop repair</a>.</p>",
+   "faqs_heading": "Acer Touchpad Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "How do I know if my Aspire needs a full palm rest?",
+     "faq_answer": "The model code tells us. A photo of the opened laptop also shows if there are screws or melted pins."
+    },
+    {
+     "faq_question": "Does the palm rest price include the keyboard?",
+     "faq_answer": "Only where Acer builds both as one part. Ask for it in the quote."
+    },
+    {
+     "faq_question": "Can a cracked pad surface be covered with film?",
+     "faq_answer": "For a short time. Cracks let in moisture, and the pointer will start to jump."
+    },
+    {
+     "faq_question": "Is the ribbon cable repair worth it?",
+     "faq_answer": "Yes. It is the cheapest hardware repair here, and it saves the pad."
+    },
+    {
+     "faq_question": "Will a black pad fit into a silver Acer?",
+     "faq_answer": "If the size and plug match, it works, but you will see the difference."
+    },
+    {
+     "faq_question": "Are Windows and files touched during this work?",
+     "faq_answer": "No. The drive stays as it is. A copy of important files is still a good habit."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2653,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-touchpad/lenovo/",
+  "rank_math_title": "Lenovo Laptop Touchpad Replacement Cost | IdeaPad",
+  "rank_math_description": "Lenovo touchpad prices: ₹800 to ₹8,000 for driver, ribbon cable, pad or palm rest. IdeaPad and ThinkPad compared, with the FRU number to check.",
+  "acf": {
+   "introduction_heading": "Lenovo Touchpad Price: IdeaPad and ThinkPad Compared",
+   "introduction_paragraph": "<p>Two Lenovo laptops with the same fault can be far apart in price. In many ThinkPads the pad is a module of its own, held by a few screws, and you find it in Lenovo’s parts list. In a slim IdeaPad it can be part of the “upper case”, together with the palm rest and sometimes the keyboard.</p><p>So look at the parts list for your serial number. If it shows “Touchpad”, you are in the third row. If it shows only “Upper case”, think of the fourth.</p>",
+   "estimated_cost_heading": "Lenovo Laptop Touchpad Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>Lenovo Touchpad Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Driver / software fix</td><td>₹800 – ₹1,500</td></tr><tr><td>Ribbon cable repair</td><td>₹1,500 – ₹2,500</td></tr><tr><td>Standard touchpad replacement</td><td>₹2,000 – ₹4,500</td></tr><tr><td>Palm-rest assembly replacement</td><td>₹3,500 – ₹8,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>To find out if the pad, the buttons or the TrackPoint has failed, see <a href=\"https://www.nsslaptopservicecenter.com/service-cost/laptop-touchpad/lenovo/\">Lenovo touchpad repair</a>.</p>",
+   "factors_affect_heading": "Lenovo Details That Change the Price",
+   "factor_paragraph": "<ul><li><strong>Module or upper case:</strong> the biggest difference of all.</li><li><strong>Glass or plastic surface:</strong> glass pads cost more, but last longer.</li><li><strong>Buttons:</strong> on many ThinkPads the three buttons belong to the pad.</li><li><strong>Fingerprint reader:</strong> a palm rest with a cut-out for it has another part number.</li><li><strong>Keyboard language:</strong> an upper case with keys must have the right layout.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New Lenovo Touchpad?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>Vantage shows the pad as switched off</li><li>The ribbon has slipped from its lock</li><li>One button is only sticky from dirt</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The pad is missing in the BIOS test</li><li>The left button no longer clicks</li><li>Liquid has run under the surface</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>For an older ThinkPad, a tested used module is a fair option. For an IdeaPad upper case, new is better, because used ones often have worn keys.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>FRU number for pad or upper case</li><li>Test of pad, buttons and TrackPoint</li><li>Battery check, as it lies right below the pad</li><li>Transfer of the fingerprint reader where needed</li><li>Final test with gestures and typing</li></ul>",
+   "brands_heading": "What to Expect by Lenovo Series",
+   "brands_paragraph": "<ul><li><strong>IdeaPad Slim:</strong> upper case on many versions</li><li><strong>ThinkPad T, L and E:</strong> separate module on most models</li><li><strong>Yoga:</strong> slim glass pad, order by machine type</li><li><strong>Legion:</strong> large pad, usually separate</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact Lenovo Touchpad Price",
+   "service_availability__near_me_paragraph": "<p>Tell us the machine type and if your laptop has a fingerprint reader next to the pad.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices Lenovo Touchpad Work",
+   "why_choose_paragraph": "<ul><li>We show you Lenovo’s part name for your model</li><li>Pad and upper case are priced side by side where both exist</li><li>A swollen battery is never covered up with a new pad</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/lenovo/\">Lenovo laptop repair</a>.</p>",
+   "faqs_heading": "Lenovo Touchpad Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "What is an “upper case” in the Lenovo list?",
+     "faq_answer": "The top part of the base with the palm rest. It can include the keyboard and the pad."
+    },
+    {
+     "faq_question": "Can only the ThinkPad buttons be replaced?",
+     "faq_answer": "On a few models yes. On most, they come with the pad."
+    },
+    {
+     "faq_question": "Why is the IdeaPad repair dearer than the ThinkPad one?",
+     "faq_answer": "Because the pad can be fixed to a larger part, which has to be bought as a whole."
+    },
+    {
+     "faq_question": "Can I upgrade to a glass pad?",
+     "faq_answer": "On some T-series ThinkPads, yes. Ask us with your machine type."
+    },
+    {
+     "faq_question": "Will my fingerprint login still work?",
+     "faq_answer": "Yes, if the reader is moved over. Windows may ask you to set it up once more."
+    },
+    {
+     "faq_question": "How do I get a fixed price?",
+     "faq_answer": "Send the machine type or serial number. We name the price after we have checked the pad."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2964,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-touchpad/macbook/",
+  "rank_math_title": "MacBook Trackpad Replacement Cost by Model | NSS",
+  "rank_math_description": "MacBook trackpad prices by model: Air from ₹3,500, Pro 13-inch from ₹5,000, Pro 16-inch up to ₹12,000. When only the cable or battery is at fault.",
+  "acf": {
+   "introduction_heading": "MacBook Trackpad Price by Model",
+   "introduction_paragraph": "<p>With a MacBook, the model gives you the price range. Look under the Apple menu, “About This Mac”, for the name and year, or on the bottom for the A-number. Then find your line in the table.</p><p>Before you accept a trackpad quote, ask one question: “Has the flex cable been tested?” The cable is a separate, small part on many Pro models. It wears out at the edge of the battery and makes a healthy trackpad look dead.</p>",
+   "estimated_cost_heading": "MacBook Trackpad Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>MacBook Trackpad Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>MacBook Air touchpad replacement</td><td>₹3,500 – ₹7,000</td></tr><tr><td>MacBook Air Retina touchpad</td><td>₹4,000 – ₹8,000</td></tr><tr><td>MacBook Pro 13-inch touchpad</td><td>₹5,000 – ₹9,000</td></tr><tr><td>MacBook Pro 15-inch touchpad</td><td>₹6,000 – ₹10,000</td></tr><tr><td>MacBook Pro 16-inch touchpad</td><td>₹7,000 – ₹12,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>A trackpad that stands higher than the palm rest points to the battery. In that case see <a href=\"https://www.nsslaptopservicecenter.com/replacement-cost/laptop-battery/macbook/\">MacBook battery replacement cost</a> first.</p>",
+   "factors_affect_heading": "Why MacBook Trackpad Prices Differ So Much",
+   "factor_paragraph": "<ul><li><strong>Size:</strong> the glass of a 16-inch Pro is about twice as large as that of an old Air.</li><li><strong>Force Touch:</strong> since 2015, sensors and a vibration motor are part of the unit.</li><li><strong>Colour:</strong> Space Grey, Silver, Gold and Midnight are different parts.</li><li><strong>Glued battery:</strong> on some models it blocks the screws of the trackpad.</li><li><strong>Origin:</strong> new, pulled from another Mac or compatible. The quote should say which.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New MacBook Trackpad?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>Only the cable is worn</li><li>The click is too hard on a model before 2015</li><li>The pointer jumps with one charger only</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The glass is cracked</li><li>There is no vibration in any corner</li><li>The unit has corrosion from liquid</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>If the battery has less than 80 percent health and the trackpad has to come out anyway, ask for both prices together. Part of the work is the same.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>A test on battery and on the charger</li><li>A battery check for swelling</li><li>A cable test with a known good part</li><li>The trackpad in the right colour</li><li>A test of pressure, haptics and gestures</li></ul>",
+   "brands_heading": "Which MacBook Trackpad Do You Have?",
+   "brands_paragraph": "<ul><li><strong>Air until 2017:</strong> moving pad with a real click</li><li><strong>Air Retina and M series:</strong> Force Touch pad</li><li><strong>Pro 13 and 14-inch:</strong> Force Touch pad with a separate cable on many models</li><li><strong>Pro 15 and 16-inch:</strong> large Force Touch pad</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact MacBook Trackpad Price",
+   "service_availability__near_me_paragraph": "<p>We need the A-number, the colour and the year. A photo of the bottom and of “About This Mac” is enough.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices MacBook Trackpad Work",
+   "why_choose_paragraph": "<ul><li>The cable is ruled out before a trackpad is quoted</li><li>The quote says if the part is new, used or compatible</li><li>The battery is handled safely, as it lies next to the pad</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/macbook/\">MacBook repair</a>.</p>",
+   "faqs_heading": "MacBook Trackpad Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "What does a MacBook Pro trackpad cable cost?",
+     "faq_answer": "It is priced apart and well below a trackpad. We quote it after we know the A-number."
+    },
+    {
+     "faq_question": "My 14-inch Pro is not in the table. What applies?",
+     "faq_answer": "Send us the A-number. We will check the part and give you a separate price."
+    },
+    {
+     "faq_question": "Is a used Apple trackpad reliable?",
+     "faq_answer": "A tested one from another Mac can work very well. It should be named as used on the bill."
+    },
+    {
+     "faq_question": "Does the trackpad have to be paired with the Mac?",
+     "faq_answer": "On some recent models, a calibration may be needed for full function. We tell you before the repair if it affects yours."
+    },
+    {
+     "faq_question": "Can a cracked trackpad cut my finger?",
+     "faq_answer": "Yes, the glass can splinter. Cover it with clear tape until it is changed."
+    },
+    {
+     "faq_question": "Is a Magic Trackpad cheaper than a repair?",
+     "faq_answer": "Sometimes, for a Mac that stays on a desk. If the battery is swelling, the Mac still has to be opened."
+    }
+   ]
+  }
+ },
+ {
+  "id": 2968,
+  "type": "service-cost",
+  "url": "https://www.nsslaptopservicecenter.com/replacement-cost/laptop-touchpad/microsoft/",
+  "rank_math_title": "Surface Touchpad Replacement Cost: Cover, Laptop, Book",
+  "rank_math_description": "Surface touchpad prices: Type Cover from ₹2,500, Surface Laptop from ₹4,000, Surface Book up to ₹10,000. When a new cover beats a repair.",
+  "acf": {
+   "introduction_heading": "Surface Touchpad Price: Start with the Device Type",
+   "introduction_paragraph": "<p>For a Surface Go or Pro you do not replace a touchpad, you replace a keyboard cover. For a Surface Laptop or Book, the pad is inside the device, and the work is what costs money. These are two different purchases, so the table has two groups.</p><p>Check if your cover is the reason: take it off, wipe the contacts and attach it again. If the keys work and only the pad is dead, look at the touchpad switch in Windows before you spend anything.</p>",
+   "estimated_cost_heading": "Microsoft Surface Touchpad Price List",
+   "estimated_cost_paragraph": "<table><thead><tr><th>Microsoft Surface Touchpad Service</th><th>Approximate Price Range</th></tr></thead><tbody><tr><td>Surface Go Type Cover touchpad</td><td>₹2,500 – ₹5,000</td></tr><tr><td>Surface Pro Type Cover touchpad</td><td>₹3,000 – ₹6,000</td></tr><tr><td>Surface Laptop touchpad replacement</td><td>₹4,000 – ₹8,000</td></tr><tr><td>Surface Book touchpad replacement</td><td>₹5,000 – ₹10,000</td></tr></tbody></table><p>Prices are estimates in Indian rupees. The final price is agreed with you before the work starts.</p><p>For tests and settings, go to <a href=\"https://www.nsslaptopservicecenter.com/service-cost/laptop-touchpad/microsoft-surface/\">Surface touchpad repair</a>.</p>",
+   "factors_affect_heading": "What Makes a Surface Touchpad Cheap or Costly",
+   "factor_paragraph": "<ul><li><strong>Cover generation:</strong> Pro 8 and later use another connector than Pro 4 to 7.</li><li><strong>Pen slot:</strong> covers with a place for the Slim Pen cost more.</li><li><strong>Fabric deck:</strong> on a Surface Laptop with Alcantara, the deck is glued and hard to lift.</li><li><strong>Haptic pad:</strong> newer Laptop models have a motor in the pad.</li><li><strong>New or used cover:</strong> the biggest saving is possible here, but look at the fold.</li></ul>",
+   "repair_vs_replacement": "Do You Really Need a New Microsoft Surface Touchpad?",
+   "repair_heading": "You may not need a new part if:",
+   "repair_paragraph": "<ul><li>The switch in Windows was off</li><li>The contacts were dirty</li><li>A firmware update brings the pad back</li></ul>",
+   "replacement_heading": "A new part makes sense if:",
+   "replacement_paragraph_": "<ul><li>The cover fails on another Surface as well</li><li>The pad of a Surface Laptop is cracked</li><li>Liquid has run into the deck</li></ul>",
+   "repair_vs_replacement_paragraph": "<p>For a Pro that is five years old or more, add the cover price to the battery condition before you decide. Two repairs can be more than the device is worth.</p>",
+   "what_included_in_laptop_paragraph": "<p>Ask for these points in any quote:</p><ul><li>A test with a second cover</li><li>A check of the connector on the tablet side</li><li>The right cover type for your generation</li><li>For Laptop and Book: opening and closing of the deck</li><li>A final test of keys, pad and gestures</li></ul>",
+   "brands_heading": "Surface Families and What Is Replaced",
+   "brands_paragraph": "<ul><li><strong>Surface Go:</strong> small Type Cover, complete</li><li><strong>Surface Pro:</strong> Type Cover by connector group</li><li><strong>Surface Laptop:</strong> pad inside the deck</li><li><strong>Surface Book:</strong> pad in the detachable base</li></ul>",
+   "service_availability_near_me_heading": "Get an Exact Microsoft Surface Touchpad Price",
+   "service_availability__near_me_paragraph": "<p>The model name is under Settings, System, About. For covers, a photo of the connector strip is also useful.</p><p>Call 97113 08884, or visit an NSS centre in Delhi, Noida, Gurugram, Pune, Mumbai (Dadar), Thane or Navi Mumbai.</p>",
+   "why_choose_heading_": "How NSS Prices Microsoft Surface Touchpad Work",
+   "why_choose_paragraph": "<ul><li>The cover is ruled out before the tablet is blamed</li><li>You hear honestly when a cover is the better purchase</li><li>Alcantara decks are inspected before we promise a repair</li></ul><p>NSS is an independent repair company, working since 2012, and not a brand service centre. More: <a href=\"https://www.nsslaptopservicecenter.com/service/laptop-repair/microsoft/\">Microsoft Surface repair</a>.</p>",
+   "faqs_heading": "Microsoft Surface Touchpad Cost: Common Questions",
+   "faq_repeater": [
+    {
+     "faq_question": "Can only the touchpad in a Type Cover be changed?",
+     "faq_answer": "No. The layers are bonded, so the complete cover is replaced."
+    },
+    {
+     "faq_question": "Does a Pro 7 cover fit a Pro 9?",
+     "faq_answer": "No. The connector changed with the Pro 8."
+    },
+    {
+     "faq_question": "Is a cover from another maker a good choice?",
+     "faq_answer": "It can be, often with Bluetooth. Check that it has a touchpad and how it is charged."
+    },
+    {
+     "faq_question": "Why is the Surface Book at the top of the list?",
+     "faq_answer": "Its base holds the pad, the keyboard and a second battery, and it is hard to open."
+    },
+    {
+     "faq_question": "Will the fabric look the same after the repair?",
+     "faq_answer": "We tell you before the work if the deck may show marks. On some models a new deck is cleaner."
+    },
+    {
+     "faq_question": "Can I use my Surface without a cover?",
+     "faq_answer": "Yes, as a tablet with touch, or with any Bluetooth keyboard and mouse."
+    }
+   ]
+  }
+ }
+]
