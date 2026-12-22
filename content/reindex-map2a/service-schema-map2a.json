@@ -1,0 +1,1002 @@
+[
+ {
+  "id": 4306,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/ashok-vihar/#service",
+   "name": "Laptop repair in Ashok Vihar, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Tea or water on your laptop in Ashok Vihar? What to do in the first ten minutes, which parts usually fail, price ranges and how to book a laptop pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/ashok-vihar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Ashok Vihar, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4309,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/kalkaji/#service",
+   "name": "Laptop repair in Kalkaji, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Living in Kalkaji, near Nehru Place? How to compare laptop repair shops, check a quote and avoid part swaps, with usual prices and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/kalkaji/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kalkaji, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4308,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/malviya-nagar/#service",
+   "name": "Laptop repair in Malviya Nagar, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "HP or Dell laptop repair in Malviya Nagar: built-in tests you can run at home, common faults with price ranges, pickup, and the nearest NSS centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/malviya-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Malviya Nagar, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4314,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/okhla-industrial-area/#service",
+   "name": "Laptop repair in Okhla Industrial Area, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Office laptop repair in Okhla Industrial Area: HP ProBook and EliteBook faults, prices, pickup of several laptops together, data safety and billing.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/okhla-industrial-area/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Okhla Industrial Area, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4313,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/patel-nagar/#service",
+   "name": "Laptop repair in Patel Nagar, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Low-cost laptop repair for students in Patel Nagar: what to fix first, what can wait, price ranges, exam-week tips and how to reach us on the Blue Line.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/patel-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Patel Nagar, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4296,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/pitampura/#service",
+   "name": "Laptop repair in Pitampura, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "HP Pavilion screen or hinge broken in Pitampura? See if both parts must be changed, HP price ranges, pickup, and the metro route to the NSS Delhi centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/pitampura/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Pitampura, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4303,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/preet-vihar/#service",
+   "name": "Laptop repair in Preet Vihar, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Laptop hot, loud or shutting down in Preet Vihar? Find the cause, compare cleaning and fan prices, and see pickup and Blue Line options to reach NSS.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/preet-vihar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Preet Vihar, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4307,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/shalimar-bagh/#service",
+   "name": "Laptop repair in Shalimar Bagh, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Laptop battery draining, swollen or stuck at 0% in Shalimar Bagh? How to test it free in Windows, battery prices by brand and how to book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/shalimar-bagh/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Shalimar Bagh, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4311,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/south-extension/#service",
+   "name": "Laptop repair in South Extension, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Premium laptop repair for South Extension: Dell XPS, Microsoft Surface, Lenovo Yoga and MacBook. What can be repaired, what it costs and safe pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/south-extension/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "South Extension, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4305,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/tilak-nagar/#service",
+   "name": "Laptop repair in Tilak Nagar, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "Need Dell laptop service near Tilak Nagar? What an independent centre can fix, Dell part prices, warranty check steps and the short Blue Line trip to NSS.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/tilak-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Tilak Nagar, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4299,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/vasant-kunj/#service",
+   "name": "Laptop repair in Vasant Kunj, Delhi",
+   "serviceType": "Laptop repair",
+   "description": "MacBook out of warranty in Vasant Kunj? When to go to Apple, when an independent repair makes sense, MacBook prices by part and how pickup works.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/delhi/vasant-kunj/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vasant Kunj, Delhi",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Delhi"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/delhi/#business",
+    "name": "NSS Laptop Service Center Delhi",
+    "url": "https://www.nsslaptopservicecenter.com/location/delhi/",
+    "telephone": "+919711308884",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "A-357, Ground Floor, Gulab Bagh, Near Nawada Metro Station Gate No. 3, Uttam Nagar",
+     "addressLocality": "New Delhi",
+     "addressRegion": "Delhi",
+     "postalCode": "110059",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4385,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/badkhal-road/#service",
+   "name": "Laptop repair in Badkhal Road, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop not reading the hard disk on Badkhal Road, Faridabad? Warning signs, how to protect your files, SSD prices and doorstep pickup by NSS.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/badkhal-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Badkhal Road, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4386,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/greenfield-colony/#service",
+   "name": "Laptop repair in Greenfield Colony, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Work from home in Greenfield Colony? Fix laptop Wi-Fi, webcam, mic and speaker problems, see part prices and book a doorstep laptop pickup in Faridabad.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/greenfield-colony/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Greenfield Colony, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4373,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-12/#service",
+   "name": "Laptop repair in Sector 12, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for lawyers, accountants and offices in Sector 12, Faridabad. Keep client files private during a repair, with prices and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-12/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 12, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4374,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-14/#service",
+   "name": "Laptop repair in Sector 14, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Asus laptop repair in Sector 14, Faridabad for VivoBook, ZenBook, TUF and ROG. Check Asus warranty first, then see faults, prices and pickup steps.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-14/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 14, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4363,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-15/#service",
+   "name": "Laptop repair in Sector 15, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo laptop repair in Sector 15, Faridabad: ThinkPad, IdeaPad, Yoga and Legion. Fixes to try first, part prices, warranty check and doorstep pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-15/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 15, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4364,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-16/#service",
+   "name": "Laptop repair in Sector 16, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Looking for Apple service in Sector 16, Faridabad? Which jobs need an Apple-authorised provider, which MacBook repairs NSS can do, prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-16/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 16, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4365,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-17/#service",
+   "name": "Laptop repair in Sector 17, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Acer laptop repair in Sector 17, Faridabad for Aspire, Swift, Nitro and TravelMate. Simple resets, Acer part prices, warranty check and pickup at home.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-17/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 17, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4366,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-19/#service",
+   "name": "Laptop repair in Sector 19, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Sony VAIO laptop repair in Sector 19, Faridabad. Which old VAIO parts can still be found, sensible upgrades, saving your data, and laptop pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-19/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 19, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4375,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-20a-20b/#service",
+   "name": "Laptop repair in Sector 20A and 20B, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Dell laptop repair in Sector 20A and 20B, Faridabad. Read Dell light codes, compare Latitude, Inspiron and Vostro costs, and book pickup from your door.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-20a-20b/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 20A and 20B, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4367,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-21c/#service",
+   "name": "Laptop repair in Sector 21C, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair in Sector 21C, Faridabad: caps lock blink codes, HP battery and fan messages, part prices, HP warranty check and doorstep pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-21c/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 21C, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4376,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-27/#service",
+   "name": "Laptop repair in Sector 27, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop dead after a power cut in Sector 27, Faridabad? Six safe checks, motherboard and charger faults explained, price ranges and pickup from your unit.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-27/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 27, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4368,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-28/#service",
+   "name": "Laptop repair in Sector 28, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Gaming laptop repair in Sector 28, Faridabad: low FPS, heat, crashes and charger faults on MSI, Nitro, TUF, Victus and Legion. Prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-28/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 28, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4369,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-29/#service",
+   "name": "Laptop repair in Sector 29, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Old laptop slow in Sector 29, Faridabad? See if an SSD, RAM or Windows 11 upgrade is worth it, with price ranges, a simple checklist and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-29/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 29, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ }
+]
