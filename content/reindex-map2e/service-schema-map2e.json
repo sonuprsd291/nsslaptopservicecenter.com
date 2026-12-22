@@ -1,0 +1,1182 @@
+[
+ {
+  "id": 4438,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/baner/#service",
+   "name": "Laptop repair in Baner, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Baner, Pune, from our Wakad centre. Dell faults and prices first, then HP, Lenovo and Asus, with directions, timings and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/baner/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Baner, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4456,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/bibwewadi/#service",
+   "name": "Laptop repair in Bibwewadi, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Original, compatible or used parts? A plain guide to laptop repair quotes for Bibwewadi, Pune, with price ranges and what to ask before you agree.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/bibwewadi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Bibwewadi, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4452,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/camp/#service",
+   "name": "Laptop repair in Camp, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Planning a RAM or SSD upgrade in Camp, Pune? Find out what your laptop accepts, what makes a real difference, price ranges and the usual mistakes.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/camp/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Camp, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4450,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/chinchwad/#service",
+   "name": "Laptop repair in Chinchwad, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Asus, Lenovo, Dell or MacBook repair for Chinchwad and Pimpri. Independent centre in nearby Wakad, prices by brand, and the authorised option too.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/chinchwad/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Chinchwad, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4460,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/dhankawadi/#service",
+   "name": "Laptop repair in Dhankawadi, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Student in Dhankawadi, Pune with a broken laptop and a small budget? Cheap safe workarounds, what to fix first, price ranges and pickup options.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/dhankawadi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Dhankawadi, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4458,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/fc-road/#service",
+   "name": "Laptop repair in FC Road, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Spilled coffee, tea or cola on a laptop on FC Road, Pune? What to do in the first minute, which drinks do most harm, repair stages and price ranges.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/fc-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "FC Road, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4451,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/hadapsar/#service",
+   "name": "Laptop repair in Hadapsar, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Acer, Dell or Asus repair for Hadapsar, Pune. Pickup or drop at Wakad, common faults with prices, and how to check a brand’s service centre first.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/hadapsar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Hadapsar, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4445,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kalyani-nagar/#service",
+   "name": "Laptop repair in Kalyani Nagar, Pune",
+   "serviceType": "Laptop repair",
+   "description": "MacBook or Windows laptop trouble in Kalyani Nagar, Pune? Company or personal device, who should repair it, what it costs and how pickup works.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kalyani-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kalyani Nagar, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4454,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/karve-nagar/#service",
+   "name": "Laptop repair in Karve Nagar, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Old laptop will not start after months in a cupboard in Karve Nagar, Pune? How to wake it up safely, what may have failed and if a repair is worth it.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/karve-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Karve Nagar, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4442,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kharadi/#service",
+   "name": "Laptop repair in Kharadi, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo, Asus or MacBook repair for Kharadi, Pune. ThinkPad docks and keys, ZenBook batteries, Mac screens, price ranges and a pickup from EON area.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kharadi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kharadi, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4457,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kothrud/#service",
+   "name": "Laptop repair in Kothrud, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Kothrud, Pune. Acer, HP, Lenovo, Asus, Dell and MacBook in one table of faults and prices, with phone help and a Wakad centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/kothrud/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kothrud, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4441,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/magarpatta-city/#service",
+   "name": "Laptop repair in Magarpatta City, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Moving from an old laptop to a new one in Magarpatta City, Pune? A checklist for files, licences, mail and passwords, plus what to do with the old one.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/magarpatta-city/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Magarpatta City, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4448,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/pimple-saudagar/#service",
+   "name": "Laptop repair in Pimple Saudagar, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Collecting a repaired laptop near Pimple Saudagar, Pune? A 10-point test at the counter, what the bill must say, and our nearby Wakad centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/pimple-saudagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Pimple Saudagar, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4443,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/viman-nagar/#service",
+   "name": "Laptop repair in Viman Nagar, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Viman Nagar, Pune: Dell and HP faults, honest prices, travel days near the airport, student needs, and pickup to our Wakad centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/viman-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Viman Nagar, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4455,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/warje/#service",
+   "name": "Laptop repair in Warje, Pune",
+   "serviceType": "Laptop repair",
+   "description": "Bluetooth mouse, earbuds or keyboard not connecting in Warje, Pune? Find out if the device or the laptop is at fault, and what a repair would cost.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/pune/warje/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Warje, Pune",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Pune"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4462,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/hiranandani-estate/#service",
+   "name": "Laptop repair in Hiranandani Estate, Thane",
+   "serviceType": "Laptop repair",
+   "description": "MacBook or laptop repair for Hiranandani Estate, Thane. Pickup rules for gated towers, common faults, price ranges and a centre in Thane West.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/hiranandani-estate/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Hiranandani Estate, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4467,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kolshet-road/#service",
+   "name": "Laptop repair in Kolshet Road, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Damp, rain and power cuts harm laptops on Kolshet Road, Thane. Monsoon care, the first signs of moisture, repair prices and a centre in Thane West.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kolshet-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kolshet Road, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4465,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/pokhran-road-no-1/#service",
+   "name": "Laptop repair in Pokhran Road No. 1, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop smells burnt, sparks or feels too hot on Pokhran Road No. 1, Thane? What to switch off first, likely causes, repair costs and where to go.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/pokhran-road-no-1/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Pokhran Road No. 1, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4466,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/pokhran-road-no-2/#service",
+   "name": "Laptop repair in Pokhran Road No. 2, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop fast offline but slow in the browser on Pokhran Road No. 2, Thane? Fix tabs, extensions, cache and memory for free, then see if RAM helps.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/pokhran-road-no-2/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Pokhran Road No. 2, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4464,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/vasant-vihar/#service",
+   "name": "Laptop repair in Vasant Vihar, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Does a laptop need a yearly service? A simple plan for homes in Vasant Vihar, Thane: what to do yourself, what a workshop does and what it costs.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/vasant-vihar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vasant Vihar, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]

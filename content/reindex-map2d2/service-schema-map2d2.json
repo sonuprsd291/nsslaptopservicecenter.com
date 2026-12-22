@@ -1,0 +1,1182 @@
+[
+ {
+  "id": 4435,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-100/#service",
+   "name": "Laptop repair in Sector 100, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Laptop needs five minutes to start in Sector 100, Noida? Find what delays it, cut the boot time for free, and see when an SSD or repair is needed.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-100/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 100, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4436,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-104/#service",
+   "name": "Laptop repair in Sector 104, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Webcam black, blurred or not found in Sector 104, Noida? Check the shutter, privacy settings and driver, then see repair options and centre details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-104/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 104, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4437,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-137/#service",
+   "name": "Laptop repair in Sector 137, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Laptop clock resets or websites show security errors in Sector 137, Noida? It may be the small CMOS battery. How to check, fix and book a repair.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-137/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 137, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4418,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-16/#service",
+   "name": "Laptop repair in Sector 16, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Looking for Lenovo service near Sector 16, Noida? When to use an authorised centre, when an independent repair helps, part prices and directions.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-16/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 16, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4419,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-27/#service",
+   "name": "Laptop repair in Sector 27, Noida",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair for Sector 27, Noida, next to Atta Market. Market repair or service centre? Compare risk, price and warranty before you decide.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-27/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 27, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4421,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-50/#service",
+   "name": "Laptop repair in Sector 50, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Setting up or repairing a laptop for parents in Sector 50, Noida? Simple settings, scam safety, small repairs with prices, and a centre next door.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-50/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 50, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4424,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-58/#service",
+   "name": "Laptop repair in Sector 58, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Tingling or a mild electric shock from a metal laptop in Sector 58, Noida? What is normal, what is dangerous, and which charger or port to check.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-58/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 58, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4425,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-59/#service",
+   "name": "Laptop repair in Sector 59, Noida",
+   "serviceType": "Laptop repair",
+   "description": "No Wi-Fi icon or a dead LAN port on your laptop in Sector 59, Noida? Tell a driver problem from a failed card, see simple fixes and repair options.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-59/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 59, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4426,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-60/#service",
+   "name": "Laptop repair in Sector 60, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Laptop screen dim, yellow or flickering in Sector 60, Noida? Rule out settings, test the cable and panel yourself, and compare screen repair prices.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-60/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 60, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4427,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-61/#service",
+   "name": "Laptop repair in Sector 61, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Missing keys, a chewed cable or a cracked screen in Sector 61, Noida? First steps for parents and pet owners, repair prices and a centre nearby.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-61/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 61, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4414,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-62/#service",
+   "name": "Laptop repair in Sector 62, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Dell, Lenovo or HP laptop repair for Sector 62, Noida. Prices by brand, help for students, exam candidates and offices, and our centre in nearby Sector 51.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-62/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 62, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4416,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-63/#service",
+   "name": "Laptop repair in Sector 63, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Sector 63, Noida offices. Chip-level motherboard work, clear approval steps, price ranges and pickup, with a centre in Sector 51.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-63/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 63, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4428,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-65/#service",
+   "name": "Laptop repair in Sector 65, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Bad sectors on your laptop hard disk in Sector 65, Noida? How to check them safely, what chkdsk can and cannot do, SSD prices and data help.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-65/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 65, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4429,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-67/#service",
+   "name": "Laptop repair in Sector 67, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Asus laptop repair for Sector 67, Noida. Before you travel to Sector 15 or 18, check your warranty, read the prices and see what we do in Sector 51.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-67/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 67, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4430,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-71/#service",
+   "name": "Laptop repair in Sector 71, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Acer laptop repair for Sector 71, Noida. Four signs of trouble in an Aspire or Nitro, repair costs, and a nearby centre with free diagnosis.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-71/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 71, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4423,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-75/#service",
+   "name": "Laptop repair in Sector 75, Noida",
+   "serviceType": "Laptop repair",
+   "description": "MacBook repair for Sector 75, Noida. What to check in macOS, common faults of Air and Pro models by year, price ranges, and our Sector 51 centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-75/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 75, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4431,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-76/#service",
+   "name": "Laptop repair in Sector 76, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Laptop says plugged in, not charging in Sector 76, Noida? Six checks from easy to hard, what each repair costs, and how to reach our nearby centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-76/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 76, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4432,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-78/#service",
+   "name": "Laptop repair in Sector 78, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Gaming laptop lagging, hot or crashing in Sector 78, Noida? Safe temperature limits, cleaning intervals, repair prices for MSI, ROG, TUF and Nitro.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-78/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 78, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4433,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-93a/#service",
+   "name": "Laptop repair in Sector 93A, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Brought a laptop from the US, UK or Dubai to Sector 93A, Noida? Warranty in India, chargers, foreign keyboards, spare parts and fair repair prices.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-93a/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 93A, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4434,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-93b/#service",
+   "name": "Laptop repair in Sector 93B, Noida",
+   "serviceType": "Laptop repair",
+   "description": "Worried about photos and bank files during a laptop repair in Sector 93B, Noida? What a technician needs, what to remove, and questions to ask.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/noida/sector-93b/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 93B, Noida",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Noida"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]
