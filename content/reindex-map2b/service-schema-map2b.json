@@ -1,0 +1,1452 @@
+[
+ {
+  "id": 4377,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-30/#service",
+   "name": "Laptop repair in Sector 30, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Cursor jumping or touchpad dead in Sector 30, Faridabad? Check the settings, find out if the battery is pushing it up, see prices and book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-30/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 30, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4370,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-31/#service",
+   "name": "Laptop repair in Sector 31, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "USB, HDMI or Type-C port loose or dead on your laptop in Sector 31, Faridabad? Learn what you can clean, what needs soldering, and how pickup works.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-31/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 31, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4378,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-32/#service",
+   "name": "Laptop repair in Sector 32, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop showing a blue screen in Sector 32, Faridabad? What common stop codes mean, which part to suspect, safe home checks, price ranges and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-32/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 32, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4379,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-35/#service",
+   "name": "Laptop repair in Sector 35, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Keys not working on your laptop in Sector 35, Faridabad? Test the keyboard, compare one-key and full replacement, see prices by brand and get a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-35/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 35, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4371,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-37/#service",
+   "name": "Laptop repair in Sector 37, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "No sound, crackling speakers or a dead mic on your laptop in Sector 37, Faridabad? Fix the settings first, then see speaker prices and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-37/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 37, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4380,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-41/#service",
+   "name": "Laptop repair in Sector 41, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Cracked laptop body, broken hinge or loose screen in Sector 41, Faridabad? See what can be repaired, hinge price ranges, and why waiting costs more.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-41/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 41, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4372,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-46/#service",
+   "name": "Laptop repair in Sector 46, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "MacBook says Service Recommended in Sector 46, Faridabad? Check the cycle count, see battery price ranges by model, and get your MacBook collected.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-46/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 46, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4381,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-49/#service",
+   "name": "Laptop repair in Sector 49, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "One laptop for the whole family in Sector 49, Faridabad? Clear junk, stop pop-ups, set up child accounts, fix wear and tear, and book a doorstep pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-49/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 49, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4382,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-50/#service",
+   "name": "Laptop repair in Sector 50, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop charger not working in Sector 50, Faridabad? Read the label, match watts and volts, spot a fake adapter, and know when the charging port is at fault.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/sector-50/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 50, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4387,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/surajkund-road/#service",
+   "name": "Laptop repair in Surajkund Road, Faridabad",
+   "serviceType": "Laptop repair",
+   "description": "Dropped your laptop near Surajkund Road, Faridabad? Check for hidden damage, save your data first, see screen and body prices, and book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/faridabad/surajkund-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Surajkund Road, Faridabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Faridabad"
+    }
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4407,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/aditya-world-city/#service",
+   "name": "Laptop repair in Aditya World City, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Pop-ups, fake alerts or a slow browser on your laptop in Aditya World City, Ghaziabad? Safe removal steps, scam warning signs and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/aditya-world-city/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Aditya World City, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4396,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/govindpuram/#service",
+   "name": "Laptop repair in Govindpuram, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop battery lasting under an hour in Govindpuram, Ghaziabad? Make a free battery report, read the result, and compare replacement prices by type.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/govindpuram/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Govindpuram, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4404,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/gt-road/#service",
+   "name": "Laptop repair in GT Road, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Billing laptop down in your GT Road shop, Ghaziabad? Keep invoices safe, find the fault quickly, see usual repair prices and arrange a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/gt-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "GT Road, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4403,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/hapur-road/#service",
+   "name": "Laptop repair in Hapur Road, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Engineering or design student near Hapur Road, Ghaziabad? Fix a laptop that lags in CAD or coding, protect project files and see repair prices.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/hapur-road/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Hapur Road, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4388,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/indirapuram/#service",
+   "name": "Laptop repair in Indirapuram, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Out-of-warranty MacBook or Asus laptop repair in Indirapuram, Ghaziabad. Common faults, price ranges by model, pickup, and the nearest NSS centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/indirapuram/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Indirapuram, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4391,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/kaushambi/#service",
+   "name": "Laptop repair in Kaushambi, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop hot or flat after the commute from Kaushambi, Ghaziabad? Learn why sleep mode drains it, change three settings, and when a repair is needed.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/kaushambi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kaushambi, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4394,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/kavi-nagar/#service",
+   "name": "Laptop repair in Kavi Nagar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Acer laptop repair in Kavi Nagar, Ghaziabad. Aspire, Nitro and Swift faults, part prices for each series, warranty check and doorstep pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/kavi-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kavi Nagar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4410,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/madhuban-bapudham/#service",
+   "name": "Laptop repair in Madhuban Bapudham, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "New laptop giving trouble in Madhuban Bapudham, Ghaziabad? What the brand warranty covers, when to use it first, and when an outside repair is better.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/madhuban-bapudham/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Madhuban Bapudham, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4400,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/mohan-nagar/#service",
+   "name": "Laptop repair in Mohan Nagar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo laptop repair in Mohan Nagar, Ghaziabad for ThinkPad, IdeaPad, Yoga and Legion. Compare part prices and book a pickup or a centre visit.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/mohan-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Mohan Nagar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4412,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/nandgram/#service",
+   "name": "Laptop repair in Nandgram, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Buying a second-hand laptop in Nandgram, Ghaziabad? Ten-minute checks for battery, screen and drive, usual repair costs, and how NSS can help.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/nandgram/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Nandgram, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4398,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/nehru-nagar/#service",
+   "name": "Laptop repair in Nehru Nagar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Sony VAIO laptop trouble in Nehru Nagar, Ghaziabad? What can still be repaired, where to go for Sony TVs and phones, and how to save old files.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/nehru-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Nehru Nagar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4408,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/pratap-vihar/#service",
+   "name": "Laptop repair in Pratap Vihar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop runs but the screen stays black in Pratap Vihar, Ghaziabad? Use a torch and a TV to find the fault, see usual costs, and book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/pratap-vihar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Pratap Vihar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4393,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/raj-nagar-extension/#service",
+   "name": "Laptop repair in Raj Nagar Extension, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair in Raj Nagar Extension, Ghaziabad. HP 15, Pavilion, Envy, ProBook and Victus faults, part prices, warranty check and society pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/raj-nagar-extension/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Raj Nagar Extension, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4392,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/raj-nagar/#service",
+   "name": "Laptop repair in Raj Nagar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "MacBook repair near RDC, Raj Nagar, Ghaziabad for out-of-warranty models. When to use Apple’s partner, price ranges by fault, and how pickup works.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/raj-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Raj Nagar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4401,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/sahibabad-industrial-area/#service",
+   "name": "Laptop repair in Sahibabad Industrial Area, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Factory and office laptop repair in Sahibabad Industrial Area, Ghaziabad. Dust damage, dispatch desk faults, a simple asset list and group pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/sahibabad-industrial-area/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sahibabad Industrial Area, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4395,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/shastri-nagar/#service",
+   "name": "Laptop repair in Shastri Nagar, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Windows stuck on repair or password forgotten in Shastri Nagar, Ghaziabad? Safe steps to get back in, protect your files and avoid a needless reset.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/shastri-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Shastri Nagar, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4406,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/shipra-suncity/#service",
+   "name": "Laptop repair in Shipra Suncity, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Dell laptop repair in Shipra Suncity, Ghaziabad for Inspiron, Vostro, Latitude and XPS. What a Service Tag tells you, part prices and home pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/shipra-suncity/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Shipra Suncity, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4389,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/vaishali/#service",
+   "name": "Laptop repair in Vaishali, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Samsung Galaxy Book or older Samsung laptop trouble in Vaishali, Ghaziabad? Known faults, what we can and cannot repair, usual costs and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/vaishali/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vaishali, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4390,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/vasundhara/#service",
+   "name": "Laptop repair in Vasundhara, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Laptop hangs, freezes or stops responding in Vasundhara, Ghaziabad? Find the cause with free Windows tools, see part prices and book a home pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/vasundhara/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vasundhara, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4405,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/wave-city/#service",
+   "name": "Laptop repair in Wave City, Ghaziabad",
+   "serviceType": "Laptop repair",
+   "description": "Surface Pro, Laptop or Go trouble in Wave City, Ghaziabad? Free reset steps, what makes Surface repair difficult, honest costs and careful pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/ghaziabad/wave-city/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Wave City, Ghaziabad",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Ghaziabad"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]
