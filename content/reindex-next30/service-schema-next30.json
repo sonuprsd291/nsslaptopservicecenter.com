@@ -1,0 +1,1716 @@
+[
+ {
+  "id": 4497,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/old-panvel/#service",
+   "name": "Laptop repair in Old Panvel, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Asus laptop repair in Old Panvel by series: VivoBook, ZenBook, TUF and ROG. Usual faults, price ranges, repair time and pickup. Also Dell, Acer and HP.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/old-panvel/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Old Panvel, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4504,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/rabale/#service",
+   "name": "Laptop repair in Rabale, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Rabale offices, workshops and homes. Charging jack, power button and port faults with price ranges, repair time and pickup and drop.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/rabale/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Rabale, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4488,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sanpada/#service",
+   "name": "Laptop repair in Sanpada, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Lines, flicker, black screen or a cracked panel? How to tell what failed, laptop screen prices for each type, and how Sanpada customers can reach NSS.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sanpada/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sanpada, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4492,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/seawoods/#service",
+   "name": "Laptop repair in Seawoods, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "HP and Lenovo laptop repair for Seawoods and Nerul: hinge, battery, keyboard and heating faults with price ranges, repair time and pickup and drop.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/seawoods/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Seawoods, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4511,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sector-15-cbd-belapur/#service",
+   "name": "Laptop repair in Sector 15, CBD Belapur, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo, Dell, HP and MacBook repair for CBD Belapur, Sector 15. Price ranges, repair time, phone number and pickup from offices. Independent centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sector-15-cbd-belapur/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 15, CBD Belapur, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4510,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sector-17-vashi/#service",
+   "name": "Laptop repair in Sector 17, Vashi, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Looking for Asus, Dell or Apple service in Sector 17, Vashi? NSS is an independent repair centre in Sector 30A, Vashi. Prices, hours, phone and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/sector-17-vashi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Sector 17, Vashi, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4498,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/taloja/#service",
+   "name": "Laptop repair in Taloja, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop slow, freezing or stuck at start-up in Taloja? See what causes it, SSD and hard drive prices, how your files are moved, and how pickup works.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/taloja/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Taloja, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4505,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/turbhe/#service",
+   "name": "Laptop repair in Turbhe, Navi Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Tea on the keyboard, sticky keys or a jumping cursor? Laptop keyboard and touchpad repair for Turbhe, with prices, first aid for spills and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/navi-mumbai/turbhe/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Turbhe, Navi Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Navi Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/#business",
+    "name": "NSS Laptop Service Center Navi Mumbai",
+    "url": "https://www.nsslaptopservicecenter.com/location/navi-mumbai/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No. 27, Ground Floor, Real Tech Park, Sector 30A, Vashi",
+     "addressLocality": "Navi Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400703",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4942,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/faridabad/#service",
+   "name": "Samsung laptop repair in Faridabad",
+   "serviceType": "Samsung laptop repair",
+   "description": "Samsung Galaxy Book touchpad, keyboard or charging fault in Faridabad? Try these checks first, then see prices, repair time and doorstep pickup by NSS.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/faridabad/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Faridabad"
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://www.nsslaptopservicecenter.com/#organization",
+    "name": "NSS Laptop Service Center",
+    "url": "https://www.nsslaptopservicecenter.com/",
+    "email": "info@nsslaptopservicecenter.com"
+   }
+  }
+ },
+ {
+  "id": 4943,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/ghaziabad/#service",
+   "name": "Samsung laptop repair in Ghaziabad",
+   "serviceType": "Samsung laptop repair",
+   "description": "Cracked or blank Samsung Galaxy Book screen in Ghaziabad? See screen price ranges, how AMOLED changes the cost, repair time and pickup from your area.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/ghaziabad/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Ghaziabad"
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/noida/#business",
+    "name": "NSS Laptop Service Center Noida",
+    "url": "https://www.nsslaptopservicecenter.com/location/noida/",
+    "telephone": "+919711373851",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "First Floor, Shop No 3, VDS Market, Street No. 7, Near Metro Station Road, Sector 51",
+     "addressLocality": "Noida",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "201303",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4944,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/gurugram/#service",
+   "name": "Samsung laptop repair in Gurugram",
+   "serviceType": "Samsung laptop repair",
+   "description": "Samsung laptop not charging or losing battery fast in Gurgaon? Check the charger first, then see battery and port prices. Walk in at Sikanderpur Market.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/gurugram/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Gurugram"
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/gurugram/#business",
+    "name": "NSS Laptop Service Center Gurugram",
+    "url": "https://www.nsslaptopservicecenter.com/location/gurugram/",
+    "telephone": "+917838499542",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No 2, Ground Floor, Vashisht Complex, Mehrauli-Gurgaon Rd, Sikanderpur Market",
+     "addressLocality": "Gurugram",
+     "addressRegion": "Haryana",
+     "postalCode": "122002",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4949,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/pune/#service",
+   "name": "Samsung laptop repair in Pune",
+   "serviceType": "Samsung laptop repair",
+   "description": "Samsung laptop hinge broken or stiff in Pune? Hinge repair cost, Galaxy Book 360 advice, repair time and hours at the NSS centre in Wakad, open till 9 PM.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/samsung/pune/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Pune"
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/pune/#business",
+    "name": "NSS Laptop Service Center Pune",
+    "url": "https://www.nsslaptopservicecenter.com/location/pune/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No. 109, 1st Floor, ANP Landmark, Near Bhumkar Chowk, Wakad",
+     "addressLocality": "Pune",
+     "addressRegion": "Maharashtra",
+     "postalCode": "411057",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4481,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/charai/#service",
+   "name": "Laptop repair in Charai, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Need a laptop repair shop near Thane station? NSS is on Khartan Road, Thane West. See what happens at the counter, common prices, hours and phone.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/charai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Charai, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4482,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/dhokali/#service",
+   "name": "Laptop repair in Dhokali, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Acer Nitro, Predator, Aspire and Swift repair for Dhokali, Thane. Fan, heating, hinge and keyboard prices, repair time and pickup. Independent centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/dhokali/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Dhokali, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4478,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kalwa/#service",
+   "name": "Laptop repair in Kalwa, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Computer technician for Kalwa, Thane, with phone number: laptop, desktop and printer faults, what to check first, price ranges, hours and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kalwa/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kalwa, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4477,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kasarvadavali/#service",
+   "name": "Laptop repair in Kasarvadavali, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Lenovo laptop repair for Kasarvadavali and Ghodbunder Road: battery, screen, hinge and board prices, repair time and pickup, so you skip the traffic.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/kasarvadavali/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kasarvadavali, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4475,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/louis-wadi/#service",
+   "name": "Laptop repair in Louis Wadi, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Office laptop repair for Louis Wadi and Wagle Estate, Thane: HP, Dell and Lenovo, a separate estimate for each laptop, prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/louis-wadi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Louis Wadi, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4476,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/majiwada/#service",
+   "name": "Laptop repair in Majiwada, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Dell laptop repair for Majiwada, Thane: screen, battery, hinge and motherboard prices, what the lights mean, repair time, phone number and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/majiwada/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Majiwada, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4470,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/manpada/#service",
+   "name": "Laptop repair in Manpada, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop battery draining, swollen or not charging in Manpada, Thane? Battery prices by type, a free health test you can run, and pickup from your home.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/manpada/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Manpada, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4479,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/mumbra/#service",
+   "name": "Laptop repair in Mumbra, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair for Mumbra with prices for common faults, a checklist for buying a used laptop, repair time, phone number and pickup or walk-in options.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/mumbra/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Mumbra, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4472,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/naupada/#service",
+   "name": "Laptop repair in Naupada, Thane",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair near Naupada, Thane: Pavilion, Envy, Spectre, Omen and Victus. Screen, keyboard and motherboard prices, repair time and phone.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/naupada/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Naupada, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4485,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/owale/#service",
+   "name": "Laptop repair in Owale, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop hot, noisy or shutting down in Owale, Thane? Find the cause, see fan cleaning and replacement prices by brand, and book a pickup from home.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/owale/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Owale, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4484,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/patlipada/#service",
+   "name": "Laptop repair in Patlipada, Thane",
+   "serviceType": "Laptop repair",
+   "description": "MacBook battery, keyboard and display repair for Patlipada and Hiranandani Estate, Thane. Price ranges by model. Independent, not Apple-authorised.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/patlipada/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Patlipada, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4480,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/rabodi/#service",
+   "name": "Laptop repair in Rabodi, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop motherboard repair for Rabodi, Thane: what chip-level repair means, prices for HP, Dell, Acer and Lenovo boards, and when to say no to a repair.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/rabodi/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Rabodi, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4474,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/teen-hath-naka/#service",
+   "name": "Laptop repair in Teen Hath Naka, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop repair near Teen Hath Naka, Thane. How to check your HP, Dell, Lenovo, Asus or Apple warranty, and when an independent repair costs less.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/teen-hath-naka/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Teen Hath Naka, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4486,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/uthalsar/#service",
+   "name": "Laptop repair in Uthalsar, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Desktop computer and PC repair for Uthalsar, Thane: no display, no power, noise and slow start. What to check, prices for drives and how to visit us.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/uthalsar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Uthalsar, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4483,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/vartak-nagar/#service",
+   "name": "Laptop repair in Vartak Nagar, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Laptop screen replacement cost for Vartak Nagar, Thane: HP, Dell, Lenovo and MacBook price ranges, how to find your panel type, and pickup and drop.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/vartak-nagar/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vartak Nagar, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4471,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/waghbil/#service",
+   "name": "Laptop repair in Waghbil, Thane",
+   "serviceType": "Laptop repair",
+   "description": "Asus laptop repair for Waghbil, Thane: battery, keyboard, hinge and board prices, checks to do in MyASUS, repair time and pickup from Ghodbunder Road.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/thane/waghbil/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Waghbil, Thane",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Thane"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4962,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/toshiba/mumbai/#service",
+   "name": "Toshiba laptop repair in Mumbai",
+   "serviceType": "Toshiba laptop repair",
+   "description": "Toshiba Satellite, Tecra or Portege repair in Mumbai: which parts are still found, hard disk and battery prices, BIOS password help and Dadar address.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/toshiba/mumbai/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Mumbai"
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4964,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/toshiba/thane/#service",
+   "name": "Toshiba laptop repair in Thane",
+   "serviceType": "Toshiba laptop repair",
+   "description": "Toshiba laptop black screen, Wi-Fi or start-up problem in Thane? Fixes to try at home, repair prices and what to bring to the NSS centre, Thane West.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/toshiba/thane/",
+   "areaServed": {
+    "@type": "City",
+    "name": "Thane"
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/thane/#business",
+    "name": "NSS Laptop Service Center Thane",
+    "url": "https://www.nsslaptopservicecenter.com/location/thane/",
+    "telephone": "+918454869184",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 1, 1st Floor, Imperial Heights, Khartan Road, Opp. Dadoji Kondev Stadium, Thane West",
+     "addressLocality": "Thane",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400601",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]
