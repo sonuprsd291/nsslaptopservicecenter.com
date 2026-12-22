@@ -1,0 +1,1123 @@
+[
+ {
+  "id": 4331,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/bandra-east-mumbai/#service",
+   "name": "Laptop repair in Bandra East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "HP EliteBook or ProBook trouble in Bandra East or BKC, Mumbai? Business laptop faults, repair price ranges, office pickup and our Dadar West centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/bandra-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Bandra East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4332,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/bandra-west-mumbai/#service",
+   "name": "Laptop repair in Bandra West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Dell laptop repair for Bandra West, Mumbai. Sea-air rust, dead ports, Inspiron and XPS prices, creative work tips and our nearest centre in Dadar.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/bandra-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Bandra West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4335,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/chembur-mumbai/#service",
+   "name": "Laptop repair in Chembur, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Acer laptop repair for Chembur, Mumbai. Fix or upgrade an Aspire, Swift or Nitro, see part prices, and choose pickup or our Dadar West centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/chembur-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Chembur, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4329,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/dadar-west-mumbai/#service",
+   "name": "Laptop repair in Dadar West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Visit the NSS laptop centre in Dadar West, Mumbai, near Plaza Cinema. Address, timings, free diagnosis, brands, board repair and price ranges.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/dadar-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Dadar West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4337,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/ghatkopar-east-mumbai/#service",
+   "name": "Laptop repair in Ghatkopar East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair for Ghatkopar East, Mumbai. HP 14, 15s and Pavilion problems of home users, costs, society pickup and what to try before you call.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/ghatkopar-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Ghatkopar East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4336,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/ghatkopar-west-mumbai/#service",
+   "name": "Laptop repair in Ghatkopar West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Dell or Acer laptop repair for Ghatkopar West, Mumbai. How the two brands differ in cost and parts, real price ranges, and pickup or Dadar visit.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/ghatkopar-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Ghatkopar West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4320,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/goregaon-east-mumbai/#service",
+   "name": "Laptop repair in Goregaon East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Searching for an HP service center in Goregaon East or on Sonawala Road? How to verify an address, and independent HP repair with prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/goregaon-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Goregaon East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4319,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/goregaon-west/#service",
+   "name": "Laptop repair in Goregaon West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "HP, Asus or Acer laptop slow or damaged in Goregaon West, Mumbai? Advice for actors, editors and students, repair prices, and pickup from your lane.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/goregaon-west/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Goregaon West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4321,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kandivali-west/#service",
+   "name": "Laptop repair in Kandivali West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Dell, HP or Asus laptop not working in Kandivali West, Mumbai? Compare repair costs by brand, avoid a long trip, and learn how to book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kandivali-west/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kandivali West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4334,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kurla-east-mumbai/#service",
+   "name": "Laptop repair in Kurla East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop screen cracked in a crowded train near Kurla East, Mumbai? What to do on the same day, how to avoid wrong panels, prices and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kurla-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kurla East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4333,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kurla-west-mumbai/#service",
+   "name": "Laptop repair in Kurla West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop dead in Kurla West, Mumbai? Do not sell it as scrap yet. How board repair works, what it costs, how to save your data, and how to book.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/kurla-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Kurla West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4328,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/lower-parel-mumbai/#service",
+   "name": "Laptop repair in Lower Parel, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop trouble before a client meeting in Lower Parel, Mumbai? A calm emergency plan, MacBook and Windows repair prices, and our centre in Dadar.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/lower-parel-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Lower Parel, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4318,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/malad-east-mumbai/#service",
+   "name": "Laptop repair in Malad East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Asus laptop repair for Malad East, Mumbai. VivoBook and TUF battery, fan and charging faults, price ranges, a five-minute check and home pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/malad-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Malad East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4317,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/malad-west-mumbai/#service",
+   "name": "Laptop repair in Malad West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "HP laptop repair for Malad West, Mumbai. Read the HP model name, see which parts fail in each series, compare repair costs and arrange a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/malad-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Malad West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4323,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/powai-mumbai/#service",
+   "name": "Laptop repair in Powai, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "MacBook, Asus or Dell trouble in Powai, Mumbai? Repair help for coders, IIT students and start-ups, with price ranges, data tips and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/powai-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Powai, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4326,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/santacruz-east-mumbai/#service",
+   "name": "Laptop repair in Santacruz East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Dell or Acer laptop repair for Santacruz East, Mumbai. Check your Dell warranty, get a fair price for keyboard, fan or board, and book a pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/santacruz-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Santacruz East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4327,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/santacruz-west-mumbai/#service",
+   "name": "Laptop repair in Santacruz West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Surface or Lenovo trouble in Santacruz West, Mumbai? Repairs for home offices and professionals, hybrid laptop tips, prices and pickup details.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/santacruz-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Santacruz West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4324,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/vile-parle-east-mumbai/#service",
+   "name": "Laptop repair in Vile Parle East, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "College laptop trouble in Vile Parle East, Mumbai? Exam-week plan, submission rescue, low-cost repairs with prices, and pickup or our Dadar centre.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/vile-parle-east-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vile Parle East, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": 4325,
+  "service": {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/vile-parle-west-mumbai/#service",
+   "name": "Laptop repair in Vile Parle West, Mumbai",
+   "serviceType": "Laptop repair",
+   "description": "Laptop fan loud, rattling or silent in Vile Parle West, Mumbai? What each sound means, when cleaning is enough, fan prices by brand, and pickup.",
+   "url": "https://www.nsslaptopservicecenter.com/service/laptop-repair/mumbai/vile-parle-west-mumbai/",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Vile Parle West, Mumbai",
+    "containedInPlace": {
+     "@type": "City",
+     "name": "Mumbai"
+    }
+   },
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.nsslaptopservicecenter.com/location/dadar/#business",
+    "name": "NSS Laptop Service Center Dadar",
+    "url": "https://www.nsslaptopservicecenter.com/location/dadar/",
+    "telephone": "+919711308600",
+    "email": "info@nsslaptopservicecenter.com",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Office No 5, Moshin Building, R K Vaidya Road, Near Plaza Cinema, Dadar West",
+     "addressLocality": "Mumbai",
+     "addressRegion": "Maharashtra",
+     "postalCode": "400028",
+     "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+     },
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "17:00"
+     }
+    ]
+   }
+  }
+ }
+]
